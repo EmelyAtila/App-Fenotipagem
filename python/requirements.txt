@@ -1,0 +1,5 @@
+opencv-python
+numpy
+openai
+argparse
+python-dotenv
